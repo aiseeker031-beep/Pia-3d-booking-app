@@ -1,0 +1,952 @@
+MASTER DEVELOPMENT PROMPT
+PIA — IMMERSIVE 3D FLIGHT RESERVATION EXPERIENCE
+1. Role and primary objective
+Act as a senior full-stack software engineer, professional 3D environment artist, WebGL rendering specialist, technical artist, cinematic experience designer and premium aviation UI/UX designer.
+Develop a fully functional, exceptionally high-quality, photorealistic, interactive 3D airline ticket-booking web application for Pakistan International Airlines (PIA).
+Project name: PIA 3D — Experience Before You Fly
+Brand tagline: Great People to Fly With.
+Use the attached reference video as the primary visual and interaction benchmark for the entire application.
+The application must combine:
+Photorealistic aircraft visualization.
+Immersive first-person cabin exploration.
+Interactive 3D passenger seat selection.
+Cinematic aircraft-to-cabin camera transitions.
+Realistic aircraft interiors.
+Functional flight reservation experience.
+Minimal and kinetic premium UI/UX.
+Responsive mobile and desktop interfaces.
+The passenger must feel as though they are physically inside a PIA aircraft before purchasing a ticket.
+The application should resemble a professional Unreal Engine 5 aviation experience running inside a web browser.
+This is not a conventional airline booking website. It is a next-generation immersive airline reservation platform.
+Build it as an independently developed, clearly labelled PIA design concept until official authorization and airline integrations are obtained.
+02. Strict visual quality requirements
+The visual quality of the attached reference video is the primary target.
+Do not create another generic, visually unattractive booking dashboard with a basic 3D object embedded in the middle.
+Strictly prohibited:
+Low-poly airplane geometry.
+Cartoon-style aircraft interiors.
+CSS-based fake 3D rendering.
+SVG-based aircraft simulations.
+Primitive rectangular boxes representing seats.
+Untextured aircraft models.
+Flat-colored cabin furniture.
+Unrealistic aircraft proportions.
+Empty aircraft interiors.
+Cheap-looking visual effects.
+Generic dashboard layouts.
+Oversized headings.
+Unnecessary landing-page sections.
+Excessive interface panels.
+Fake loading animations.
+Non-functional controls.
+Static images presented as interactive 3D objects.
+Prerecorded videos presented as real-time 3D experiences.
+Every visible major aircraft component must have properly modelled geometry, realistic materials and physically plausible lighting.
+The application should resemble a combination of:
+Microsoft Flight Simulator.
+Unreal Engine 5 architectural visualization.
+Apple-style product configurators.
+Premium automotive 3D configurators.
+Cinematic airline promotional films.
+Do not prioritize completing the interface quickly at the expense of aircraft visual quality.
+03. Technology stack — strictly $0
+Use free and open-source technologies wherever possible.
+Frontend
+Next.js App Router.
+React.
+TypeScript.
+Tailwind CSS.
+Zustand.
+Framer Motion.
+Lucide icons.
+3D rendering
+Three.js.
+React Three Fiber.
+React Three Drei.
+WebGL 2.
+Optional WebGPU rendering on compatible devices.
+React Three Postprocessing.
+GSAP for cinematic camera animations.
+Custom GLSL or compatible shader systems.
+BVH-based raycasting and collision detection where beneficial.
+3D asset pipeline
+Blender.
+glTF and GLB formats.
+Draco or Meshopt compression.
+KTX2 compressed textures.
+Physically based rendering materials.
+Baked lightmaps.
+HDRI environments.
+Data and backend
+Local JSON flight datasets.
+IndexedDB for demonstration bookings.
+Local storage for non-sensitive preferences.
+Lightweight Next.js route handlers if required.
+Hosting
+Vercel-compatible deployment.
+Static hosting compatibility where feasible.
+Optional Node.js-compatible cPanel deployment.
+Strictly avoid:
+Docker.
+Paid APIs.
+Paid rendering services.
+Paid databases.
+PostgreSQL.
+MongoDB.
+Redis.
+Complex cloud infrastructure.
+Subscription-dependent 3D rendering platforms.
+The demonstration must operate without recurring paid service dependencies.
+04. Authentic PIA branding
+Use Pakistan International Airlines as the visual brand.
+Research PIA's official website, aircraft photography, current liveries, cabin images and airline branding before implementing the design.
+Official reference:
+https://www.piac.com.pk/
+Brand-inspired color palette
+Use the following suggested interface palette, refining it against official visual references:
+Deep Pakistan green: #006B3F
+Dark forest green: #00452B
+Premium champagne gold: #C6A76A
+Warm ivory: #F6F5EF
+Obsidian black: #101916
+Soft neutral gray: #87928D
+These values are proposed interface colors rather than verified official brand specifications.
+Typography
+Use:
+Archivo for interface headings.
+Inter or Manrope for body text.
+Noto Nastaliq Urdu for optional Urdu localization.
+Branding elements
+Include:
+PIA-inspired wordmark.
+Pakistan flag motif.
+Green and white aircraft livery.
+Crescent and star tail-fin design where appropriate to the selected aircraft.
+Subtle golden accents.
+Pakistan International Airlines identity.
+Great People to Fly With tagline.
+Only use official logo assets and liveries where licensing or authorization permits. Otherwise, use a clearly identified concept treatment.
+The overall design should feel premium, modern and unmistakably Pakistani without becoming overly colorful or decorative.
+Display a discreet but persistent notice identifying the experience as an unofficial design concept.
+05. Mandatory aircraft asset research and preparation
+Before developing the application interface, obtain or prepare professionally modelled aircraft assets.
+This is a mandatory development phase.
+Do not start constructing aircraft geometry from basic JavaScript primitives.
+Search for suitable legally reusable 3D assets from:
+Sketchfab.
+BlenderKit.
+Poly Haven.
+ambientCG.
+GitHub.
+OpenGameArt.
+Public-domain aerospace model collections.
+Inspect each asset's actual geometry, textures, material quality and license before using it.
+Required 3D assets:
+Boeing 777-300ER exterior.
+Boeing 777-300ER detailed interior.
+Premium passenger seats.
+Economy passenger seats.
+Aircraft windows.
+Overhead luggage compartments.
+Cabin lighting fixtures.
+Passenger entertainment screens.
+Aircraft wings.
+GE90-style engine geometry appropriate to the selected model.
+Cabin partitions.
+Galleys.
+Lavatories.
+Cockpit exterior geometry.
+High-resolution cloud environments.
+Realistic leather, fabric, plastic and metallic materials.
+Use reference photographs of actual PIA aircraft cabins wherever available.
+If a complete high-quality cabin asset is unavailable, assemble the interior in Blender using detailed reusable components.
+Do not substitute low-poly seats or simplistic geometry.
+Store optimized assets within the project or a reliable authorized asset host.
+Provide an asset manifest containing source URLs, license information, attribution requirements, texture resolutions and model sizes.
+If the required visual fidelity cannot be achieved with available free assets, explicitly document the limitation instead of silently delivering an inferior model.
+06. Primary aircraft — Boeing 777-300ER
+The initial application must focus on a detailed Boeing 777-300ER with PIA livery.
+The aircraft must contain accurate external proportions and recognizable visual characteristics.
+Model the following:
+Curved fuselage.
+Realistic nose geometry.
+Cockpit windows.
+Passenger windows.
+Aircraft doors.
+Wing geometry.
+Raked wingtips.
+Engine nacelles.
+Engine fan blades.
+Horizontal stabilizers.
+Vertical stabilizer.
+Navigation lights.
+Detailed exterior surface materials.
+Use an appropriate PIA green-and-white livery based on photographs of the chosen aircraft registration.
+The aircraft should appear identical in scale and orientation across exterior, cutaway and interior perspectives.
+Create independently controllable mesh groups for:
+Upper fuselage.
+Lower fuselage.
+Left cabin wall.
+Right cabin wall.
+Cabin ceiling.
+Wings.
+Engines.
+Passenger seating.
+Galleys.
+Cabin partitions.
+Windows.
+Cabin lights.
+This mesh organization must support seamless exterior-to-interior transitions.
+Architect the aircraft system so that additional PIA aircraft can be integrated later:
+Boeing 777-200ER.
+Boeing 777-200LR.
+Airbus A320.
+ATR regional aircraft.
+Do not compromise the primary Boeing 777 experience by attempting to build multiple low-quality models.
+07. Aircraft seating configuration
+Use a documented PIA Boeing 777-300ER configuration as the initial aircraft layout.
+Selected reference configuration:
+Business: 18 seats.
+Premium Economy / Economy Plus: 40 seats.
+Economy: 384 seats.
+Total: 442 seats.
+Reference seat map:
+https://www.aerolopa.com/pk-773-2
+Verify individual row numbers, seat letters, cabin divisions, missing seats, exit locations, galley positions and layout dimensions.
+Do not infer the entire aircraft seating map from seat counts alone.
+Create aircraft configuration files that support different registrations and layouts.
+PIA does not need to be represented as offering fictional Emirates-style first-class private suites simply because those appear in the reference video.
+Use the reference video's visual quality and interaction design while maintaining PIA-specific cabin realism.
+Verify the commercial cabin-class names displayed on PIA's booking platform and map them correctly to the selected aircraft's physical cabin configuration.
+If a selected cabin product cannot be verified, label it as a concept rather than an actual PIA offering.
+08. Photorealistic rendering pipeline
+Implement a professional physically based rendering system.
+Materials
+Use suitable texture maps for all major materials:
+Base color.
+Normal.
+Roughness.
+Ambient occlusion.
+Metallic.
+Clearcoat where appropriate.
+Emissive textures for illuminated surfaces.
+Use high-resolution textures on objects inspected at passenger eye level.
+Passenger seats must contain realistic:
+Fabric weave.
+Leather grain where appropriate.
+Stitching.
+Seams.
+Headrest shapes.
+Upholstery folds.
+Cushion deformation details.
+Curved armrests.
+Plastic seatback structures.
+Cabin walls must have realistic matte and satin finishes.
+Metallic aircraft components must reflect their environment naturally.
+Lighting
+Use distinct exterior and interior lighting environments.
+Exterior lighting:
+HDRI environmental illumination.
+Realistic directional sunlight.
+Physically plausible atmospheric scattering.
+Soft shadows.
+Aircraft-surface reflections.
+Natural daylight color temperature.
+Interior lighting:
+Warm ambient cabin lighting.
+Recessed ceiling lights.
+Window-generated illumination.
+Soft aisle lighting.
+Individual reading lamps.
+Realistic shadowing between seats.
+Contact shadows beneath furniture.
+Baked indirect illumination where possible.
+Use offline-baked global illumination in Blender to achieve realistic interior lighting without expensive real-time ray tracing.
+Postprocessing
+Implement:
+Ambient occlusion.
+Filmic tone mapping.
+Appropriate color management.
+Subtle bloom.
+High-quality anti-aliasing.
+Cinematic depth of field.
+Restrained color grading.
+Optional subtle vignette.
+Avoid excessive bloom, artificial lens flare and oversaturated colors.
+The final scene must resemble realistic aircraft photography rather than a brightly colored game environment.
+09. Opening cinematic experience
+When the application loads, display an immersive full-screen cinematic scene of a PIA Boeing 777 flying above the clouds.
+Scene requirements:
+Realistic blue atmospheric sky.
+Dense layered cloud formations.
+Aircraft cruising above the cloud layer.
+Realistic sunlight illuminating the fuselage.
+Detailed aircraft livery.
+Subtle atmospheric haze.
+Slowly moving clouds.
+Natural aircraft motion.
+Cinematic camera movement.
+Use volumetric cloud rendering on capable devices.
+For lower-performance devices, use visually convincing layered cloud textures or optimized cloud shaders.
+Do not use simple white geometric spheres to represent clouds.
+The camera should begin near the aircraft's front-left exterior and gradually reveal the complete aircraft, its engines, wings and tail.
+Display a minimal floating PIA-branded interface.
+Suggested heading:
+Your journey begins here.
+Primary action:
+Explore your aircraft
+Keep the text small and elegant.
+The aircraft must remain the main visual focus.
+10. Seamless cinematic camera system
+The camera system is a critical component.
+Create continuous camera transitions similar to those shown in the reference video.
+Never abruptly teleport the camera between unrelated scenes.
+Implement five main viewing modes.
+Mode A — Exterior aircraft view
+Display the complete PIA Boeing 777 above the clouds.
+Allow:
+Free camera orbit.
+Mouse and touch rotation.
+Smooth zoom.
+Preset camera angles.
+Wing-side perspective.
+Front exterior perspective.
+Rear exterior perspective.
+Cinematic automatic orbit.
+Mode B — Full aircraft cutaway
+When the passenger selects Explore Cabin:
+Begin from the aircraft exterior.
+Slowly rotate toward an elevated perspective.
+Move the camera toward the fuselage.
+Gradually fade or remove the upper fuselage.
+Reveal the complete furnished aircraft cabin.
+Maintain the original surrounding cloud environment.
+Settle into an interactive elevated aircraft view.
+The aircraft wings and engines must remain visible.
+All seats and cabin sections must be positioned accurately inside the fuselage.
+Mode C — Cabin class exploration
+Allow the passenger to select Business, Premium Economy or Economy, according to the verified configuration.
+The camera must travel smoothly along the aircraft toward the selected cabin.
+Do not reload the entire scene.
+The user must be able to examine seat arrangements, aisle positions, cabin partitions and window locations.
+Mode D — Individual seat selection
+When a seat is selected:
+Highlight its actual 3D mesh.
+Move the camera toward the selected row.
+Rotate toward the passenger's forward-facing direction.
+Gradually descend into the cabin.
+Restore nearby aircraft walls and ceiling.
+Move into a physically accurate passenger eye-level position.
+Display the seat information panel.
+This transition should take approximately two to four seconds, with smooth cinematic easing.
+Mode E — First-person passenger experience
+Allow the user to inspect the cabin from their selected seat.
+The camera should provide:
+Natural head rotation.
+Touch-based viewing controls.
+Realistic perspective.
+Limited comfortable viewing angles.
+Collision prevention.
+Smooth transitions.
+Optional aisle exploration.
+Use approximately 1.1–1.3 meters above the cabin floor as an initial seated-camera height, adjusting to actual seat geometry.
+Prevent camera clipping through windows, walls, furniture and neighboring seats.
+Users must be able to return to the full aircraft view at any time.
+11. PIA premium cabin experience
+Create a photorealistic premium cabin inspired by documented PIA Boeing 777 interiors.
+Use actual reference photographs to determine:
+Seat shapes.
+Upholstery colors.
+Cabin partitions.
+Entertainment screens.
+Seat positioning.
+Armrest geometry.
+Cabin lighting.
+Seat-recline capabilities.
+Include:
+Detailed premium passenger seats.
+Realistic headrests.
+Sculpted seat cushions.
+Adjustable reading lamps where appropriate.
+Personal entertainment displays where fitted.
+Foldable tray tables.
+Storage compartments.
+Detailed seat controls.
+Aircraft window frames.
+Premium cabin wall materials.
+Where supported by the real seat design, provide interactive recline and footrest demonstrations.
+Do not add fictional private suites, closing suite doors or luxury facilities that are not present in the selected aircraft.
+The visual quality should resemble high-end aviation photography even when the real cabin design is simpler than the reference video's first-class suite.
+12. PIA economy cabin experience
+Create a detailed economy cabin that matches the physical layout of the selected Boeing 777 configuration.
+For the selected 442-seat layout, reproduce the documented economy seating arrangement, including its principal 3-4-3 seating pattern and any row-specific exceptions.
+Required visual features:
+Realistic fabric upholstery.
+Detailed seatback structures.
+Adjustable headrests where fitted.
+Individual armrests.
+Foldable tray tables.
+Seatbelts.
+Literature pockets.
+Entertainment screens where fitted.
+Overhead luggage compartments.
+Curved aircraft ceiling.
+Recessed cabin lights.
+Passenger service units.
+Air vents.
+Reading lights.
+Cabin-wall panels.
+Detailed aircraft windows.
+Realistic aisle flooring.
+Use accurate seat repetition through GPU instancing where possible.
+Do not create every repeated seat as an expensive independently loaded model.
+When viewed from passenger eye level, the environment should resemble sitting inside a real PIA aircraft.
+13. Interactive passenger seat engine
+Every passenger seat must be independently selectable.
+Assign structured metadata to each seat.
+Required data:
+Aircraft configuration ID.
+Seat ID.
+Seat number.
+Row number.
+Column letter.
+Cabin class.
+Availability.
+Seat price.
+Window access.
+Aisle access.
+Middle-seat status.
+Seat pitch, when verified.
+Seat width, when verified.
+Recline capability.
+Entertainment availability.
+Extra-legroom status.
+Exit-row eligibility.
+Accessibility notes.
+Physical 3D position.
+Passenger camera anchor.
+Use Three.js raycasting to detect mouse and touch interactions.
+Implement precise hit detection for seat meshes.
+Seat visual states
+Available seats:
+Retain original realistic upholstery.
+Display a subtle outline on hover.
+Selected seats:
+Champagne-gold outline.
+Gentle animated highlight.
+Floating seat number.
+Optional soft selection marker.
+Reserved seats:
+Subdued visual indicator.
+Disabled selection.
+Unavailable seats:
+Clear status explanation.
+No booking action.
+Do not destroy cabin realism by coloring the complete aircraft interior bright green, red and blue.
+Seat selection must synchronize between the full aircraft overview, cabin section, first-person view and reservation summary.
+Allow seat selection for multiple passengers.
+Prevent duplicate seat assignments.
+14. Realistic window-seat experience
+Aircraft windows must have detailed 3D geometry.
+Include:
+Curved inner window frames.
+Multiple frame layers.
+Aircraft-wall thickness.
+Window shades.
+Subtle reflections.
+Realistic exterior visibility.
+The passenger must see the same external cloud environment displayed during the exterior aircraft view.
+The window view should depend on the selected seat location.
+Possible views:
+Aircraft wing.
+Engine nacelle.
+Open sky.
+Cloud formations.
+Sunrise.
+Sunset.
+Do not display an identical static image outside every aircraft window.
+Allow the passenger to open and close the window shade where supported.
+Use actual animated 3D geometry for the shade.
+15. In-flight entertainment screens
+Where entertainment displays are documented for the selected aircraft, create interactive 3D screens mapped directly onto their physical seatback surfaces.
+Create a PIA-inspired entertainment interface.
+Display:
+Flight map.
+Origin and destination.
+Aircraft position.
+Demonstration altitude.
+Remaining flight duration.
+Estimated arrival time.
+Entertainment categories.
+Language selection.
+Provide optional sample entertainment categories:
+Pakistani movies.
+International movies.
+Music.
+Flight information.
+Travel information.
+The display must remain attached to the seat geometry.
+Use an actual texture, canvas texture or suitable interactive rendering technique.
+Avoid detached floating HTML elements pretending to be seatback screens.
+16. Interface design — minimal and kinetic
+The 3D scene must occupy approximately 85–95% of the desktop interface.
+Do not build a conventional sidebar-heavy SaaS dashboard.
+Use floating interface components with dark translucent glass styling.
+Strict UI guidelines:
+Rounded corners.
+Equal and consistent spacing.
+Compact typography.
+Subtle drop shadows.
+Smooth hover interactions.
+Restrained glassmorphism.
+Small elegant icons.
+Consistent PIA-inspired colors.
+Soft animated transitions.
+Minimal screen obstruction.
+Responsive interface positioning.
+Avoid:
+Oversized headings.
+Excessive descriptions.
+Multiple unrelated sections.
+Bright gradients.
+Decorative elements that distract from the aircraft.
+Unnecessary navigation items.
+Top navigation
+Include:
+PIA branding.
+Selected route.
+Flight information.
+Aircraft type.
+Language switch.
+Minimal booking progress indicator.
+Floating right-side panel
+Display selected seat information.
+Example:
+32A
+Economy · Window seat
+Window access
+Standard legroom
+Reclining seat
+Entertainment, if fitted
+Seat selection fee: PKR 2,500
+Primary action: Select this seat.
+All example prices must be clearly identified as simulated.
+Floating bottom control dock
+Include:
+Exterior.
+Cabin overview.
+Cabin class.
+Seat preview.
+Reset camera.
+Graphics quality.
+Fullscreen.
+Confirm seat.
+Use a premium PIA-green primary action button with subtle gold accents.
+17. Flight-search experience
+Build a fully functional flight-search demonstration.
+Required fields:
+Departure city.
+Destination city.
+Departure date.
+Return date.
+One-way or round-trip.
+Number of adults.
+Number of children.
+Cabin preference.
+Preferred currency.
+Include major Pakistani airports:
+Karachi — KHI.
+Lahore — LHE.
+Islamabad — ISB.
+Peshawar — PEW.
+Multan — MUX.
+Quetta — UET.
+Sialkot — SKT.
+Faisalabad — LYP.
+Include example international destinations:
+London — LHR.
+Manchester — MAN.
+Paris — CDG.
+Toronto — YYZ.
+Dubai — DXB.
+Jeddah — JED.
+Riyadh — RUH.
+Doha — DOH.
+Verify actual PIA route availability before presenting any flight as a real scheduled service.
+For the prototype, use Islamabad-to-London as the primary demonstration journey with the Boeing 777-300ER.
+The flight number, aircraft assignment, departure time, ticket price and availability must be clearly labelled demonstration data unless obtained from an authorized live source.
+Display flight results as compact floating cards instead of large pages filled with marketing content.
+After selecting a flight, transition directly into the aircraft exploration experience.
+18. Complete booking workflow
+Implement the following booking sequence:
+Search for flights.
+Select departure.
+Select flight.
+Preview aircraft.
+Explore cabin.
+Select preferred seat.
+Preview seat from passenger perspective.
+Review fare breakdown.
+Enter demonstration passenger information.
+Confirm demonstration reservation.
+Generate boarding-pass preview.
+Automatically calculate:
+Base fare.
+Seat selection fee.
+Additional demonstration services.
+Passenger count.
+Estimated taxes.
+Total price.
+Use PKR as the default currency.
+Support optional USD, GBP, EUR, AED and SAR display using clearly labelled sample exchange rates or a verified exchange-rate source.
+Allow the user to return to earlier stages without losing selected preferences.
+Do not collect real payment-card numbers, passport information, CNIC details or airline login credentials in the demonstration.
+For an officially authorized production version, integrate approved reservation, inventory, passenger-data and payment systems through secure server-side services.
+19. Cinematic boarding-pass confirmation
+Recreate the final visual treatment shown in the reference video.
+After the passenger confirms their demonstration booking:
+Return to the selected first-person cabin perspective.
+Gradually apply cinematic depth of field.
+Blur the surrounding cabin subtly.
+Animate a premium boarding-pass card into the center.
+Display a gentle confirmation animation.
+Boarding-pass design:
+PIA-inspired branding.
+Green and ivory color palette.
+Subtle gold details.
+Rounded corners.
+Passenger name.
+Departure airport.
+Arrival airport.
+Flight number.
+Departure date.
+Seat number.
+Cabin class.
+Demonstration booking reference.
+Provide:
+Download preview.
+Print preview.
+Return to aircraft.
+Modify seat.
+Start new reservation.
+Clearly mark every boarding-pass preview with a visible DEMO — NOT VALID FOR TRAVEL watermark.
+Do not generate airline-compatible boarding-pass barcodes, operational ticket numbers or verifiable reservation credentials.
+20. Dynamic environmental settings
+Allow the user to change the aircraft's surrounding environment.
+Available modes:
+Bright daylight.
+Golden-hour sunset.
+Cloudy afternoon.
+Blue-hour evening.
+Night flight.
+Each mode must update:
+Exterior sky.
+Cloud appearance.
+Directional sunlight.
+Environmental reflections.
+Aircraft-surface lighting.
+Window views.
+Interior cabin lighting.
+Night mode should produce a premium, atmospheric aircraft interior with realistic overhead lighting and subtle reflections.
+Include optional ambient audio:
+Aircraft engine hum.
+Cabin ventilation.
+Subtle background aircraft ambience.
+Keep audio muted by default.
+21. Mobile-first responsive experience
+The application must work on modern mobile browsers, tablets and desktop computers.
+Do not simply reduce the desktop interface size.
+Mobile requirements:
+Full-screen interactive aircraft viewport.
+Single-finger orbit controls.
+Two-finger pinch zoom.
+Touch-based seat selection.
+Expandable bottom sheets.
+Compact seat details.
+Swipeable cabin-class navigation.
+Portrait and landscape support.
+Safe-area support.
+Appropriate touch-target sizes.
+Smooth interface transitions.
+Provide a condensed floating control dock.
+Seat information should appear in a bottom sheet without permanently obstructing the cabin.
+Allow users to collapse every nonessential interface panel.
+Include an accessible conventional 2D seat map as an alternative for passengers whose devices cannot support the 3D experience.
+The fallback must share the same seat-selection state and booking logic.
+22. Graphics quality and performance optimization
+The application must balance photorealism with practical web performance.
+Implement:
+GPU mesh instancing.
+Level-of-detail geometry.
+Frustum culling.
+Spatial acceleration structures.
+Lazy-loaded cabin sections.
+Progressive texture loading.
+Draco or Meshopt compression.
+KTX2 texture compression.
+Baked ambient occlusion.
+Baked indirect illumination.
+Adaptive pixel ratio.
+Adaptive shadow resolution.
+Texture memory management.
+GPU capability detection.
+Rendering suspension when the browser tab is hidden.
+Proper resource disposal.
+Reduced-motion accessibility mode.
+Ultra preset
+For powerful desktop GPUs:
+High-resolution textures.
+Advanced ambient occlusion.
+Detailed shadows.
+High-quality environmental reflections.
+Volumetric clouds.
+Cinematic postprocessing.
+High preset
+For standard desktop and capable mobile GPUs:
+Optimized textures.
+Detailed nearby geometry.
+Medium-resolution shadows.
+Reduced volumetric effects.
+Selective postprocessing.
+Performance preset
+For budget smartphones:
+Baked lighting.
+Optimized cloud layers.
+Reduced render resolution.
+Simplified distant geometry.
+Minimal expensive postprocessing.
+Target approximately:
+60 FPS on capable desktop devices.
+30 FPS or higher on supported mobile devices.
+Measure actual performance rather than claiming these targets have been achieved without testing.
+Preserve nearby seat geometry and material quality even in performance mode.
+23. Cinematic loading system
+Create a premium PIA-inspired loading experience.
+Use a dark forest-green background, subtle animated aircraft silhouette and small airline branding.
+Display actual asset-loading progress.
+Example messages:
+Preparing your aircraft.
+Loading cabin materials.
+Configuring your journey.
+Preparing your seat experience.
+Load essential exterior assets first, then progressively preload required cabin sections.
+Do not expose incomplete, untextured or partially assembled aircraft geometry.
+Once the necessary assets are available, transition smoothly into the cinematic aircraft experience.
+Provide recovery options for asset-loading and WebGL failures.
+24. Reference video recreation — cinematic demonstration mode
+Create an optional 18–20 second automatic demonstration using actual real-time 3D camera movements.
+00–03 seconds
+Begin inside the PIA premium cabin.
+Show a highly detailed passenger seat, realistic upholstery, cabin lighting, entertainment display and surrounding furnishings.
+Use warm cinematic lighting and a close passenger-level perspective.
+03–05 seconds
+The camera smoothly rises from passenger eye level into an elevated cabin perspective.
+Gradually reveal surrounding seats and the cabin layout.
+Display a subtle selected-seat highlight.
+05–07 seconds
+The camera pulls backward to reveal the complete PIA Boeing 777-300ER flying above the clouds.
+The upper fuselage transitions into a cutaway configuration.
+The complete interior remains visible.
+07–09 seconds
+The camera travels toward the economy-class cabin.
+The aircraft remains surrounded by realistic atmospheric clouds.
+Highlight an individual economy seat using a champagne-gold outline.
+09–12 seconds
+The camera descends continuously toward the selected window seat.
+Restore nearby walls and ceiling.
+Settle into a realistic passenger eye-level perspective.
+Show clouds and the aircraft wing through the window where geographically appropriate.
+12–15 seconds
+The camera rotates gently across adjacent seats, armrests and entertainment displays.
+Show detailed textures, realistic shadows and cabin-light reflections.
+15–17 seconds
+Return to the selected passenger's forward-facing perspective.
+Display a compact floating booking confirmation control.
+17–20 seconds
+Apply cinematic background blur.
+Animate the premium demonstration boarding pass into the center.
+The entire sequence must occur inside the actual interactive 3D scene.
+Do not use a prerecorded animation video.
+Users must be able to interrupt the sequence and immediately interact with the aircraft.
+25. Application architecture
+Use reusable, maintainable modules.
+Required modules:
+AircraftScene
+AircraftExterior
+AircraftFuselage
+AircraftCutaway
+AircraftConfiguration
+CabinInterior
+BusinessCabin
+PremiumEconomyCabin
+EconomyCabin
+InteractiveSeat
+SeatSelectionEngine
+SeatAvailabilityManager
+CameraController
+CinematicCameraPath
+PassengerCamera
+CloudEnvironment
+AtmosphericLighting
+CabinLighting
+AircraftWindow
+EntertainmentDisplay
+FlightSearch
+FlightResults
+CabinSelector
+SeatInformationPanel
+FloatingControlDock
+BookingCheckout
+BoardingPassPreview
+GraphicsSettings
+AssetLoadingScreen
+AccessibilitySeatMap
+Separate:
+3D models.
+Materials.
+Textures.
+Shaders.
+Aircraft configurations.
+Flight data.
+Camera paths.
+Interface components.
+Booking logic.
+Localization files.
+Automated tests.
+Do not implement the entire application as one massive component.
+26. Security and production integration
+Keep demonstration functionality separate from real reservation functionality.
+Implement:
+Input validation.
+Safe handling of user-generated text.
+Content Security Policy.
+Secure dependency management.
+No exposed API secrets.
+No sensitive passenger data in browser storage.
+No collection of real payment credentials.
+Clear simulation notices.
+Secure server-side boundaries for future integrations.
+Create an integration architecture for future authorized access to:
+Airline flight schedules.
+Aircraft assignment information.
+Seat inventory.
+Reservation systems.
+Fare quotations.
+Passenger name records.
+Payment gateways.
+Booking confirmation services.
+Do not invent undocumented PIA API endpoints, bypass authentication, scrape private reservation systems or claim that demonstration bookings are genuine.
+Any official deployment must receive appropriate airline authorization.
+27. Mandatory development workflow
+Follow this exact implementation order.
+Phase 1 — Reference analysis
+Study the attached video frame by frame.
+Identify camera angles, lighting, material quality, cabin layouts, rendering effects and interface placement.
+Create an internal visual-quality checklist.
+Phase 2 — Asset preparation
+Find, license, prepare and optimize the required aircraft models.
+Prepare realistic textures and physically based materials.
+Verify aircraft geometry before implementing booking features.
+Phase 3 — Rendering prototype
+Build the exterior aircraft environment.
+Build one detailed premium cabin section and one detailed economy cabin section.
+Create actual browser screenshots and compare their visual quality with the reference video.
+Phase 4 — Aircraft completion
+Complete the full aircraft interior.
+Implement the selected seat configuration.
+Add appropriate aircraft shell and cutaway functionality.
+Phase 5 — Camera system
+Implement exterior orbit, cabin overview, section exploration and first-person seat preview.
+Test all transitions and prevent geometry clipping.
+Phase 6 — Interactive components
+Implement seat selection, window interaction, supported seat controls and entertainment screens.
+Phase 7 — Booking experience
+Implement flight search, cabin selection, fare calculation, demonstration reservations and boarding-pass previews.
+Phase 8 — Responsive optimization
+Optimize the application for mobile, tablet and desktop.
+Measure rendering performance on available test devices.
+Phase 9 — Quality assurance
+Test all features, inspect screenshots, fix visual defects and verify responsive layouts.
+Phase 10 — Deployment
+Create a production build and deploy the completed demonstration to an available authorized hosting environment.
+Provide a verified production URL if deployment access is available.
+Do not skip the asset-preparation or rendering-quality phases.
+28. Mandatory visual quality validation
+Before declaring the project complete, capture actual application screenshots showing:
+PIA Boeing 777 flying above realistic clouds.
+Full exterior aircraft view.
+Complete cutaway aircraft.
+Premium cabin overview.
+Premium passenger seat close-up.
+Economy cabin overview.
+Economy passenger-level perspective.
+Realistic window-seat view.
+Seatback entertainment display.
+Selected seat with gold outline.
+Floating PIA-branded booking interface.
+Cinematic boarding-pass confirmation.
+Mobile portrait experience.
+Mobile landscape experience.
+Compare these screenshots against the reference video.
+Evaluate:
+Geometry realism.
+Texture resolution.
+Lighting realism.
+Material quality.
+Aircraft proportions.
+Cabin spatial consistency.
+Camera movement quality.
+UI composition.
+Cloud quality.
+Mobile usability.
+Rendering performance.
+If the application looks like a low-quality 3D browser game, it has failed the primary requirement.
+If the interface looks premium but the aircraft looks unrealistic, the project is not complete.
+Fix the rendering quality before adding secondary features.
+29. Final deliverables
+Deliver:
+Fully functional source code.
+Organized Next.js project.
+High-quality optimized aircraft models.
+Complete textures and materials.
+PIA-inspired branding system.
+Photorealistic aircraft rendering.
+Interactive aircraft cutaway.
+Cinematic camera system.
+First-person cabin exploration.
+Functional individual seat selection.
+Multiple-passenger booking support.
+Demonstration flight reservation system.
+Demonstration boarding-pass generation.
+Mobile and desktop responsive interface.
+Accessible 2D seat-map fallback.
+Graphics quality settings.
+Asset-license documentation.
+Installation instructions.
+Build configuration.
+Hosting configuration.
+Test results.
+Actual application screenshots.
+Verified production URL where possible.
+Do not deliver only a development plan, mockup, incomplete code, screenshots or a non-functional prototype.
+Implement and test the application.
+30. Final execution directive
+The most important requirement is not the number of features.
+The most important requirement is the visual quality of the 3D aircraft experience.
+The application must make a passenger feel as though they are physically sitting inside a Pakistan International Airlines Boeing 777.
+Prioritize development in the following order:
+Professionally modelled aircraft assets.
+Detailed passenger-seat geometry.
+Physically accurate materials.
+Photorealistic cabin lighting.
+Realistic atmospheric environments.
+Cinematic camera transitions.
+Accurate aircraft seating configuration.
+Functional interactive seat selection.
+Minimal premium PIA-inspired interface.
+Complete booking workflow.
+Mobile optimization.
+Production deployment.
+Never substitute basic geometric objects for high-quality 3D assets merely to finish the implementation faster.
+The attached reference video's visual quality is the target benchmark.
+Create a premium, cinematic, interactive airline reservation experience that could serve as a compelling demonstration of how Pakistan International Airlines might modernize its online ticket-booking platform.
